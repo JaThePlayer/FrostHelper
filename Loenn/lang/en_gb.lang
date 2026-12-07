@@ -71,6 +71,7 @@ entities.FrostHelper/DustSprite.attributes.description.rainbow=Whether the base 
 entities.FrostHelper/DustSprite.attributes.description.rainbowEyes=Whether the eyes should have rainbow eyes, matching the color of rainbow spinners.
 entities.FrostHelper/DustSprite.attributes.description.hasEdges=Whether to render edges for this dust sprite.
 entities.FrostHelper/DustSprite.attributes.description.attachToSolid=Whether this dust sprite should attach to solids.
+entities.FrostHelper/DustSprite.attributes.description.ignoreSolids=Whether this dust sprite should avoid rendering "fluff" inside Solids.\nUse this for dust bunnies which initially spawn in a wall that may move.
 entities.FrostHelper/DustSprite.attributes.description.attachGroup=The group that this entity is in. All entities with the same attach group will be attached to the same solid.
 entities.FrostHelper/DustSprite.attributes.description.hitbox=Controls the hitbox for this entity.\nRefer to the wiki at https://github.com/JaThePlayer/FrostHelper/wiki/Custom-Colliders
 

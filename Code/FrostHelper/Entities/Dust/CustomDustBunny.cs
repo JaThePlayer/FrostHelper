@@ -35,7 +35,8 @@ internal sealed class CustomDustBunny : DustStaticSpinner {
             DustGraphicsDirectory.Get(data.Attr("directory", "danger/dustcreature")),
             data.GetColor("tint", "ffffff"),
             data.GetColor("eyeColor", "ff0000"),
-            false, true, true) {
+            data.Bool("ignoreSolids", false),
+            true, true) {
             Rainbow = data.Bool("rainbow", false),
             RainbowEyes = data.Bool("rainbowEyes", false),
             //HasEdges = data.Bool("hasEdges", true)
