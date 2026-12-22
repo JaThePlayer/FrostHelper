@@ -30,7 +30,7 @@
     <PackageReference Include="Mono.Cecil" PrivateAssets="all" Version="0.11.6.0" IncludeAssets="compile" />
     <PackageReference Include="MonoModReorg.RuntimeDetour" PrivateAssets="all" IncludeAssets="compile" Version="23.3.22.1" />
     <PackageReference Include="MonoModReorg.Utils" PrivateAssets="all" IncludeAssets="compile" Version="23.3.22.1" />
-    <PackageReference Include="YamlDotNet" PrivateAssets="all" Version="11.2.1" IncludeAssets="compile" />
+    <PackageReference Include="YamlDotNet" PrivateAssets="all" Version="18.1.2" IncludeAssets="compile" />
     <PackageReference Include="NLua" Version="1.4.25" IncludeAssets="compile" />
     <PackageReference Include="BepInEx.AssemblyPublicizer.MSBuild" Version="0.4.0">
       <PrivateAssets>all</PrivateAssets>
