@@ -37,6 +37,7 @@ jautils.createPlacementsPreserveOrder(dust, "default", {
     { "attachGroup", -1, "FrostHelper.attachGroup" },
     { "hitbox", "C,6,0,0;R,16,4,-8,-3", "FrostHelper.collider" },
     { "attachToSolid", false },
+    { "ignoreSolids", false },
     { "rainbow", false },
     { "rainbowEyes", false },
 })
